@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ab2.Ab2Tests" tests="9" skipped="0" failures="1" errors="0" timestamp="2025-12-24T01:41:03.835Z" hostname="MSI" time="0.077">
+  <properties/>
+  <testcase name="testComputationSanity1()" classname="ab2.Ab2Tests" time="0.034"/>
+  <testcase name="testComputationSanity2()" classname="ab2.Ab2Tests" time="0.005"/>
+  <testcase name="testComputationSanity3()" classname="ab2.Ab2Tests" time="0.001"/>
+  <testcase name="testLastThree()" classname="ab2.Ab2Tests" time="0.01">
+    <failure message="java.lang.NullPointerException: Cannot load from object array because &quot;mn&quot; is null" type="java.lang.NullPointerException">java.lang.NullPointerException: Cannot load from object array because &quot;mn&quot; is null
+	at ab2.Ab2Tests.testLastThree(Ab2Tests.java:473)
+</failure>
+  </testcase>
+  <testcase name="testConstruction()" classname="ab2.Ab2Tests" time="0.001"/>
+  <testcase name="testToSingleTape()" classname="ab2.Ab2Tests" time="0.003"/>
+  <testcase name="testHasPath1()" classname="ab2.Ab2Tests" time="0.01"/>
+  <testcase name="testHasPath2()" classname="ab2.Ab2Tests" time="0.002"/>
+  <testcase name="testLarger()" classname="ab2.Ab2Tests" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
